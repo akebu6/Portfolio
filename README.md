@@ -1,12 +1,19 @@
-# Portfolio
+# Akebu Simasiku — Portfolio (Streamlit)
 
-Welcome to my portfolio website. The website is currently under construction using Streamlit, a Python open-source library.
+Personal portfolio for **Akebu Simasiku** (Data Engineer & Power BI Developer · Microsoft Fabric Certified Engineer · MSc AI Candidate), designed with a sleek dark theme (`#0F0F1A` / `#1A1A2E`, accents `#22D3EE`, `#A598FF`, `#FF4D7D`).
 
-## TECH STACK
+## Quick Setup
+1. Open `config.py` and replace the placeholder `linkedin_url` and `twitter_url` with your exact profile URLs.
+2. Push this folder to your GitHub `Portfolio` repo.
+3. On **Streamlit Community Cloud**, deploy with main file path **`app.py`**.
+   - Public apps are **unlimited and free** on Streamlit Community Cloud!
 
-## FEATURES
+## Run Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
 
-## LEARNINGS
-
-### Screenshot
-<img width="333" alt="Screenshot 2023-08-31 at 4 16 38 PM" src="https://github.com/akebu6/Portfolio/assets/74776297/151070ea-37b4-4ad9-8078-a7e4a96b2bd5">
+## Notes
+- Your phone number is intentionally omitted from the public portfolio for privacy; add it in `config.py` only if you want it public.
+- The contact form posts directly to `asimasiku999@gmail.com` via FormSubmit (you'll get a one-time confirmation email from FormSubmit after the first submission).
